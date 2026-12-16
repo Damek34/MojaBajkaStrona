@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Kategoria Produktów - Moja Bajka</title>
+    <link rel="stylesheet" href="css/styles.css?v=4">
+    <link rel="stylesheet" href="css/category.css?v=5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header z nawigacją -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="Moja Bajka" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html#produkty">Produkty</a></li>
+                        <li><a href="index.html#uslugi">Usługi</a></li>
+                        <li><a href="index.html#onas">O nas</a></li>
+                        <li><a href="index.html#kontakt">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sekcja kategorii -->
+    <section class="category-section">
+        <div class="container">
+            <a href="index.html#produkty" class="back-link">← Wróć do ofert</a>
+            <h1 id="categoryTitle" class="category-title">Kategoria</h1>
+            <p id="categoryDescription" class="category-description"></p>
+            
+            <div id="categoryContent" class="category-content">
+                <div class="products-gallery">
+                    <!-- Produkty będą wstawiane przez JavaScript -->
+                </div>
+            </div>
+
+            <div id="noproducts" class="no-products" style="display: none;">
+                <p>Nie dodano jeszcze produktów do tej kategorii.</p>
+                <p>Zdjęcia umieść w folderze: <code id="imageFolder"></code></p>
+                <p>Dodaj produkt w pliku <code>data/products.json</code> i podaj ścieżkę do jego zdjęcia.</p>
+            </div>
+
+            <div id="loadError" class="no-products" style="display: none;">
+                <p>Nie udało się wczytać katalogu produktów. Sprawdź, czy plik <code>data/products.json</code> jest dostępny.</p>
+                <p id="localFileHelp" style="display: none;">Jeśli otwierasz stronę bezpośrednio z dysku (adres zaczyna się od <code>file://</code>), uruchom <code>start-local.bat</code> albo użyj rozszerzenia Live Server w VS Code.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Moja Bajka - Kwiaciarnia. Wszystkie prawa zastrzeżone.</p>
+            <a class="footer-feature-link" href="https://www.toogoodtogo.com/pl/find/banino/kwiaciarniamojabajkaiwonacichoszbukietkwiatow50/groceries/bukietkwiatow50-274847420571531776" target="_blank" rel="noopener noreferrer">Znajdź nas na Too Good To Go</a>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=100063696379900" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/bajka_moja/" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/category.js?v=5"></script>
+</body>
+</html>

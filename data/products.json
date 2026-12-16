@@ -1,0 +1,797 @@
+{
+  "categories": {
+    "kwiaty-ciete": {
+      "name": "Kwiaty cięte",
+      "description": "Bukiety okolicznościowe, bukiety ślubne i wianki komunijne.",
+      "icon": "🌹",
+      "imageFolder": "assets/products/kwiaty-ciete",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/kwiaty-ciete/photo_1_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/kwiaty-ciete/photo_2_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/kwiaty-ciete/photo_3_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/kwiaty-ciete/photo_4_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/kwiaty-ciete/photo_5_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/kwiaty-ciete/photo_6_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/kwiaty-ciete/photo_7_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 8",
+          "image": "assets/products/kwiaty-ciete/photo_8_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 9",
+          "image": "assets/products/kwiaty-ciete/photo_9_2026-12-16_17-39-01.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 10",
+          "image": "assets/products/kwiaty-ciete/photo_1_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 11",
+          "image": "assets/products/kwiaty-ciete/photo_2_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 12",
+          "image": "assets/products/kwiaty-ciete/photo_3_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 13",
+          "image": "assets/products/kwiaty-ciete/photo_4_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 14",
+          "image": "assets/products/kwiaty-ciete/photo_5_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 15",
+          "image": "assets/products/kwiaty-ciete/photo_6_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 16",
+          "image": "assets/products/kwiaty-ciete/photo_7_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 17",
+          "image": "assets/products/kwiaty-ciete/photo_8_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 18",
+          "image": "assets/products/kwiaty-ciete/photo_9_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 19",
+          "image": "assets/products/kwiaty-ciete/photo_10_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 20",
+          "image": "assets/products/kwiaty-ciete/photo_11_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 21",
+          "image": "assets/products/kwiaty-ciete/photo_12_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 22",
+          "image": "assets/products/kwiaty-ciete/photo_13_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 23",
+          "image": "assets/products/kwiaty-ciete/photo_14_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 24",
+          "image": "assets/products/kwiaty-ciete/photo_15_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        },
+        {
+          "title": "Zdjęcie 25",
+          "image": "assets/products/kwiaty-ciete/photo_16_2026-12-16_18-03-40.jpg",
+          "icon": "🌹"
+        }
+      ]
+    },
+    "wience-wiazanki-pogrzebowe": {
+      "name": "Wieńce i wiązanki pogrzebowe",
+      "description": "Kompozycje kwiatowe przygotowane na pożegnanie bliskich.",
+      "icon": "🕊️",
+      "imageFolder": "assets/products/wience-wiazanki-pogrzebowe",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_1_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_2_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_3_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_4_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_5_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_6_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/wience-wiazanki-pogrzebowe/photo_7_2026-12-16_18-38-14.jpg",
+          "icon": "🕊️"
+        }
+      ]
+    },
+    "boxy": {
+      "name": "Boxy",
+      "description": "Kwiatowe boxy na prezent i wyjątkowe okazje.",
+      "icon": "📦",
+      "imageFolder": "assets/products/boxy",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/boxy/photo_1_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/boxy/photo_2_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/boxy/photo_3_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/boxy/photo_4_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/boxy/photo_5_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/boxy/photo_6_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/boxy/photo_7_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 8",
+          "image": "assets/products/boxy/photo_8_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        },
+        {
+          "title": "Zdjęcie 9",
+          "image": "assets/products/boxy/photo_9_2026-12-16_18-09-03.jpg",
+          "icon": "📦"
+        }
+      ]
+    },
+    "lasy-w-szkle": {
+      "name": "Lasy w szkle",
+      "description": "Roślinne kompozycje zamknięte w szklanych naczyniach.",
+      "icon": "🌱",
+      "imageFolder": "assets/products/lasy-w-szkle",
+      "products": []
+    },
+    "dekoracje-sal-i-kosciolow": {
+      "name": "Dekoracje sal i kościołów",
+      "description": "Oprawa kwiatowa uroczystości, sal i kościołów.",
+      "icon": "✨",
+      "imageFolder": "assets/products/dekoracje-sal-i-kosciolow",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_1_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_2_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_3_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_4_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_5_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_6_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/dekoracje-sal-i-kosciolow/photo_7_2026-12-16_18-18-06.jpg",
+          "icon": "✨"
+        }
+      ]
+    },
+    "scianki-balonowe": {
+      "name": "Ścianki balonowe",
+      "description": "Balonowe dekoracje i tła na uroczystości.",
+      "icon": "🌈",
+      "imageFolder": "assets/products/scianki-balonowe",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/scianki-balonowe/photo_1_2026-12-16_18-32-41.jpg",
+          "icon": "🌈"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/scianki-balonowe/photo_2_2026-12-16_18-32-41.jpg",
+          "icon": "🌈"
+        }
+      ]
+    },
+    "cyfry-podswietlane-wynajem": {
+      "name": "Podświetlane cyfry na wynajem",
+      "description": "Cyfry „1” oraz „8” do wynajęcia.",
+      "icon": "💡",
+      "imageFolder": "assets/products/cyfry-podswietlane-wynajem",
+      "products": []
+    },
+    "rosliny-doniczkowe": {
+      "name": "Rośliny doniczkowe",
+      "description": "Rośliny doniczkowe oraz gotowe kompozycje.",
+      "icon": "🪴",
+      "imageFolder": "assets/products/rosliny-doniczkowe",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/rosliny-doniczkowe/photo_1_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/rosliny-doniczkowe/photo_2_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/rosliny-doniczkowe/photo_3_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/rosliny-doniczkowe/photo_4_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/rosliny-doniczkowe/photo_5_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/rosliny-doniczkowe/photo_6_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/rosliny-doniczkowe/photo_7_2026-12-16_18-30-54.jpg",
+          "icon": "🪴"
+        }
+      ]
+    },
+    "kwiaty-sztuczne": {
+      "name": "Kwiaty sztuczne",
+      "description": "Kwiaty sztuczne, kompozycje i ikebany.",
+      "icon": "🌺",
+      "imageFolder": "assets/products/kwiaty-sztuczne",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/kwiaty-sztuczne/photo_1_2026-12-16_18-24-35.jpg",
+          "icon": "🌺"
+        }
+      ]
+    },
+    "kartki-i-opakowania": {
+      "name": "Kartki i opakowania",
+      "description": "Kartki okolicznościowe, koperty, torby i papier prezentowy.",
+      "icon": "💌",
+      "imageFolder": "assets/products/kartki-i-opakowania",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/kartki-i-opakowania/photo_1_2026-12-16_18-20-32.jpg",
+          "icon": "💌"
+        }
+      ]
+    },
+    "balony-i-helium": {
+      "name": "Balony i pompowanie helem",
+      "description": "Balony oraz usługa pompowania ich helem.",
+      "icon": "🎈",
+      "imageFolder": "assets/products/balony-i-helium",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/balony-i-helium/photo_1_2026-12-16_18-10-39.jpg",
+          "icon": "🎈"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/balony-i-helium/photo_2_2026-12-16_18-10-39.jpg",
+          "icon": "🎈"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/balony-i-helium/photo_3_2026-12-16_18-10-39.jpg",
+          "icon": "🎈"
+        }
+      ]
+    },
+    "upominki-i-gadzety": {
+      "name": "Upominki i gadżety",
+      "description": "M.in. kubki, kieliszki, skarbonki i breloki.",
+      "icon": "🎁",
+      "imageFolder": "assets/products/upominki-i-gadzety",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/upominki-i-gadzety/photo_1_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/upominki-i-gadzety/photo_2_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/upominki-i-gadzety/photo_3_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/upominki-i-gadzety/photo_4_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/upominki-i-gadzety/photo_5_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/upominki-i-gadzety/photo_6_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/upominki-i-gadzety/photo_7_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 8",
+          "image": "assets/products/upominki-i-gadzety/photo_8_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 9",
+          "image": "assets/products/upominki-i-gadzety/photo_9_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 10",
+          "image": "assets/products/upominki-i-gadzety/photo_10_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 11",
+          "image": "assets/products/upominki-i-gadzety/photo_11_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 12",
+          "image": "assets/products/upominki-i-gadzety/photo_12_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 13",
+          "image": "assets/products/upominki-i-gadzety/photo_13_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 14",
+          "image": "assets/products/upominki-i-gadzety/photo_14_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 15",
+          "image": "assets/products/upominki-i-gadzety/photo_15_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 16",
+          "image": "assets/products/upominki-i-gadzety/photo_16_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 17",
+          "image": "assets/products/upominki-i-gadzety/photo_17_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 18",
+          "image": "assets/products/upominki-i-gadzety/photo_18_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 19",
+          "image": "assets/products/upominki-i-gadzety/photo_19_2026-12-16_18-36-21.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 20",
+          "image": "assets/products/upominki-i-gadzety/photo_20_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 21",
+          "image": "assets/products/upominki-i-gadzety/photo_21_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 22",
+          "image": "assets/products/upominki-i-gadzety/photo_22_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 23",
+          "image": "assets/products/upominki-i-gadzety/photo_23_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 24",
+          "image": "assets/products/upominki-i-gadzety/photo_24_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 25",
+          "image": "assets/products/upominki-i-gadzety/photo_25_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 26",
+          "image": "assets/products/upominki-i-gadzety/photo_26_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 27",
+          "image": "assets/products/upominki-i-gadzety/photo_27_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 28",
+          "image": "assets/products/upominki-i-gadzety/photo_28_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 29",
+          "image": "assets/products/upominki-i-gadzety/photo_29_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        },
+        {
+          "title": "Zdjęcie 30",
+          "image": "assets/products/upominki-i-gadzety/photo_30_2026-12-16_18-36-22.jpg",
+          "icon": "🎁"
+        }
+      ]
+    },
+    "swiece": {
+      "name": "Świece",
+      "description": "Świece sojowe The Candle i Flagolie, szkło rzemieślnicze oraz świece tradycyjne.",
+      "icon": "🕯️",
+      "imageFolder": "assets/products/swiece",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/swiece/photo_1_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/swiece/photo_2_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/swiece/photo_3_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/swiece/photo_4_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 5",
+          "image": "assets/products/swiece/photo_5_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 6",
+          "image": "assets/products/swiece/photo_6_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 7",
+          "image": "assets/products/swiece/photo_7_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 8",
+          "image": "assets/products/swiece/photo_8_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 9",
+          "image": "assets/products/swiece/photo_9_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 10",
+          "image": "assets/products/swiece/photo_10_2026-12-16_18-33-54.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 11",
+          "image": "assets/products/swiece/photo_1_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 12",
+          "image": "assets/products/swiece/photo_2_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 13",
+          "image": "assets/products/swiece/photo_3_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 14",
+          "image": "assets/products/swiece/photo_4_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 15",
+          "image": "assets/products/swiece/photo_5_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 16",
+          "image": "assets/products/swiece/photo_6_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 17",
+          "image": "assets/products/swiece/photo_7_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 18",
+          "image": "assets/products/swiece/photo_8_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 19",
+          "image": "assets/products/swiece/photo_9_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 20",
+          "image": "assets/products/swiece/photo_10_2026-12-16_18-41-04.jpg",
+          "icon": "🕯️"
+        }
+      ]
+    },
+    "olejki-zapachowe": {
+      "name": "Olejki zapachowe",
+      "description": "Olejki eteryczne i perfumowane.",
+      "icon": "🌼",
+      "imageFolder": "assets/products/olejki-zapachowe",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/olejki-zapachowe/photo_1_2026-12-16_18-28-02.jpg",
+          "icon": "🌼"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/olejki-zapachowe/photo_2_2026-12-16_18-28-02.jpg",
+          "icon": "🌼"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/olejki-zapachowe/photo_3_2026-12-16_18-28-02.jpg",
+          "icon": "🌼"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/olejki-zapachowe/photo_4_2026-12-16_18-28-02.jpg",
+          "icon": "🌼"
+        }
+      ]
+    },
+    "wody-perfumowane": {
+      "name": "Wody perfumowane",
+      "description": "Wody perfumowane Avon oraz Flagolie.",
+      "icon": "🧴",
+      "imageFolder": "assets/products/wody-perfumowane",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/wody-perfumowane/photo_1_2026-12-16_18-39-38.jpg",
+          "icon": "🧴"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/wody-perfumowane/photo_1_2026-12-16_18-39-49.jpg",
+          "icon": "🧴"
+        }
+      ]
+    },
+    "ziemia-i-keramzyt": {
+      "name": "Ziemia i keramzyt",
+      "description": "Podłoża i keramzyt do pielęgnacji roślin.",
+      "icon": "🪨",
+      "imageFolder": "assets/products/ziemia-i-keramzyt",
+      "products": []
+    },
+    "nawozy": {
+      "name": "Nawozy",
+      "description": "Nawozy do roślin domowych i ogrodowych.",
+      "icon": "🌿",
+      "imageFolder": "assets/products/nawozy",
+      "products": []
+    },
+    "oslonki-doniczki": {
+      "name": "Osłonki i doniczki",
+      "description": "Osłonki ceramiczne i plastikowe.",
+      "icon": "🏺",
+      "imageFolder": "assets/products/oslonki-doniczki",
+      "products": []
+    },
+    "znicze-i-wklady": {
+      "name": "Znicze i wkłady",
+      "description": "Znicze, wkłady parafinowe, olej oraz znicze LED.",
+      "icon": "🕯️",
+      "imageFolder": "assets/products/znicze-i-wklady",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/znicze-i-wklady/photo_1_2026-12-16_18-42-27.jpg",
+          "icon": "🕯️"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/znicze-i-wklady/photo_2_2026-12-16_18-42-27.jpg",
+          "icon": "🕯️"
+        }
+      ]
+    },
+    "anioly-gipsowe": {
+      "name": "Anioły gipsowe",
+      "description": "Dekoracyjne anioły wykonane z gipsu.",
+      "icon": "👼",
+      "imageFolder": "assets/products/anioly-gipsowe",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/anioly-gipsowe/photo_1_2026-12-16_18-05-04.jpg",
+          "icon": "👼"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/anioly-gipsowe/photo_2_2026-12-16_18-05-04.jpg",
+          "icon": "👼"
+        },
+        {
+          "title": "Zdjęcie 3",
+          "image": "assets/products/anioly-gipsowe/photo_3_2026-12-16_18-05-04.jpg",
+          "icon": "👼"
+        },
+        {
+          "title": "Zdjęcie 4",
+          "image": "assets/products/anioly-gipsowe/photo_4_2026-12-16_18-05-04.jpg",
+          "icon": "👼"
+        }
+      ]
+    },
+    "pakowanie-prezentow": {
+      "name": "Pakowanie prezentów",
+      "description": "Usługa estetycznego pakowania prezentów.",
+      "icon": "🎀",
+      "imageFolder": "assets/products/pakowanie-prezentow",
+      "products": [
+        {
+          "title": "Zdjęcie 1",
+          "image": "assets/products/pakowanie-prezentow/photo_1_2026-12-16_18-29-23.jpg",
+          "icon": "🎀"
+        },
+        {
+          "title": "Zdjęcie 2",
+          "image": "assets/products/pakowanie-prezentow/photo_2_2026-12-16_18-29-23.jpg",
+          "icon": "🎀"
+        }
+      ]
+    }
+  }
+}
